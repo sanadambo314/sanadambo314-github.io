@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dambo | Book an appointment</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #e9e0d2;
+      color: #382419;
+      font: 1rem/1.5 system-ui, sans-serif;
+    }
+    main {
+      width: min(100%, 700px);
+      overflow: hidden;
+      border: 1px solid #c7b298;
+      border-radius: 20px;
+      background: #fbf7f0;
+      box-shadow: 0 20px 60px #38241924;
+      text-align: center;
+    }
+    img { display: block; width: 100%; height: auto; }
+    section { padding: clamp(24px, 6vw, 48px); }
+    h1 {
+      margin: 0;
+      font: 400 clamp(1.9rem, 5vw, 3rem)/1.15 Georgia, serif;
+    }
+    p { margin: 14px 0 24px; }
+    a {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 8px;
+      background: #4a2d20;
+      color: #fffaf3;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { background: #653e2b; }
+    a:focus-visible { outline: 3px solid #4a2d20; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="dambo.png" alt="Dambo">
+    <section>
+      <h1>Book an appointment</h1>
+      <p>View available times and book through Google Calendar.</p>
+      <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ00qOB9viwA_J0b6Hwq9LnCcKZzCz6_iK69VzShiwoFyONBAOhTBxY8s71S4Zl-o-C5GpgC9ivv">View available times</a>
+    </section>
+  </main>
+</body>
+</html>
